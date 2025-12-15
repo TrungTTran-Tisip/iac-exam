@@ -10,10 +10,10 @@ on:
   workflow_dispatch:
 
 env:
-  ARM_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
-  ARM_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
-  ARM_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
-  ARM_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+  ARM_CLIENT_ID: ${{ secrets.96ae596b-7b33-4c5e-98d6-019cc33080cd }}
+  ARM_CLIENT_SECRET: ${{ secrets.3PV8Q~S~ra2plnhpVdDhGiSiY3TqA5gN5_MqfcU~ }}
+  ARM_SUBSCRIPTION_ID: ${{ secrets.7a3c6854-0fe1-42eb-b5b9-800af1e53d70 }}
+  ARM_TENANT_ID: ${{ secrets.6980af2f-acfc-4513-ac50-552bcfdb01a0 }}
 
 jobs:
   terraform:
