@@ -49,7 +49,7 @@ jobs:
     - name: Terraform Plan
       id: plan
       if: github.event_name == 'pull_request'
-      run: terraform plan -no-color -input=false -var="admin_ssh_public_key=${{ secrets.VM_SSH_PUBLIC_KEY }}"
+      run: terraform plan -no-color -input=false -var="admin_ssh_public_key=${{ secrets.AAAAB3NzaC1yc2EAAAADAQABAAACAQDHJJ7WYSHU8w04rsSNsDutUjXqCsSeNQ+1pI9Yf7e+WrxRCAvI0rl7pAis1IOLpBZ+bUmoTB8r9EWiiT5HqO33Qu35q+MjiCecmnTgvfzo/sryjVjr15zYOj+/oroDfRe+hsq/3idhtyIncTqIk0s9bUOT53334nQZ1kbkUl2VuYd8QfSX/DiyM9W9x5HjZlHT33rf4W4fRJpeVWDsocZdkxp0NV9KSs4Wf3Sn3CEMJKg2E7iQ9Pfh/E1YJM9Dklvl1sDhq0ZQLByFY48UYs/CC7aXcS20NqFUGQmqOx35CF1L+wYyTGncH2iS5+NJK6sSOmH/reurdRsicn3l+uliCnyuRNrMpEll2WaOwp30M67RDpzejhrP/AEOC9bNwDKI4a1h9H74Zp4bNVq9JQJnvIMHHSApOkmnrW4wCFpQRDBrbctvqPwxXDszD4ZfvlkfO97/2gvp26lfeJtggKS4GA297uEJZALJ8v48KzuEyw0XITkgU+kUxvm2ThQWG74qSSbdJTqY0XDN2uMgV/i92FVXvfBXXG568gNk5pU7m0aNGit+80thVeHky2ZI0c2nfjukqhcLrnVSRh/IlBszxqSMWGzdizVxirlbZFLBGdpgBWgK1UZU4to9YxPCSljawYJ/WJUztbIxVGjW+SlWMxornYNHQBR/xNOy3Ld8ow== trungt@The-sin-MacBook-Pro.local }}"
       continue-on-error: true
     
     - name: Comment PR with Plan
